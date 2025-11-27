@@ -1,0 +1,37 @@
+[
+    {
+        "descricao": "mercado",
+        "valor": 390.0,
+        "tipo": "despesa"
+    },
+    {
+        "descricao": "sal\u00e1rio",
+        "valor": 4500.0,
+        "tipo": "receita"
+    },
+    {
+        "descricao": "aluguel",
+        "valor": 1200.0,
+        "tipo": "despesa"
+    },
+    {
+        "descricao": "jkkhk",
+        "valor": 90.0,
+        "tipo": "despesa"
+    },
+    {
+        "descricao": "mercado",
+        "valor": 300.0,
+        "tipo": "despesa"
+    },
+    {
+        "descricao": "almo\u00e7o",
+        "valor": 40.0,
+        "tipo": "despesa"
+    },
+    {
+        "descricao": "almo\u00e7o",
+        "valor": 20.0,
+        "tipo": "despesa"
+    }
+]
